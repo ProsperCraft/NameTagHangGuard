@@ -1,0 +1,7 @@
+{
+  "type": "code", "modid": "nametaghangguard", "name": "Name Tag Hang Guard",
+  "authors": ["ProsperCraft"], "version": "1.0.0", "side": "client",
+  "requiredOnClient": false, "requiredOnServer": false,
+  "description": "Bounds The Basics name-tag visibility queries to prevent enormous render-thread scans.",
+  "dependencies": { "game": "1.22.7" }
+}
