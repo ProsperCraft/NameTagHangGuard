@@ -47,6 +47,7 @@ Extract `thebasics.dll` from The Basics 5.9.0 for the regression suite. Game and
 third-party assemblies are not redistributed. Tests patch the actual The Basics
 methods with Harmony, using a mocked world so no real enormous scan runs.
 
-Release ZIP SHA256: `4eb1a227cf20a486daf4ee919dc75e4ccaf196d2e549bdbae3d5887e85aae064`.
-The release contains the original tested binary/ZIP; this repository README
-includes additional publication and testing notes.
+The release ZIP was rebuilt without debug symbols on September 23, 2026 to remove
+an embedded local build path. Runtime code and mod version are unchanged; the
+regression suite was rerun. Its checksum differs from the original September 19
+build. No account settings, game logs, saves or crash dumps are distributed.
