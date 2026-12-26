@@ -51,3 +51,5 @@ The release ZIP was rebuilt without debug symbols on September 23, 2026 to remov
 an embedded local build path. Runtime code and mod version are unchanged; the
 regression suite was rerun. Its checksum differs from the original September 19
 build. No account settings, game logs, saves or crash dumps are distributed.
+
+**For the Vintage Story developers** — Anego Studios and the original game authors may [reuse any of our own code in the game](UPSTREAM-PERMISSION.md), including in commercial releases.
